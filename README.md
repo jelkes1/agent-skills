@@ -43,6 +43,10 @@ Core SuperDoc usage guidelines for vanilla JavaScript applications. Contains ini
 - Collaboration modules
 - AI integration
 
+## Free and open source
+
+SuperDoc is free and open source under AGPLv3. A commercial license is available when your application needs an alternative to AGPLv3. These skill files are MIT licensed. [SuperDoc licensing](https://docs.superdoc.dev/resources/license/).
+
 ## Installation
 
 ```bash
@@ -52,8 +56,8 @@ npx skills add superdoc-dev/agent-skills
 Or install specific skills:
 
 ```bash
-npx skills add superdoc-dev/agent-skills/superdoc-react
-npx skills add superdoc-dev/agent-skills/superdoc-core
+npx skills add superdoc-dev/agent-skills --skill superdoc-react
+npx skills add superdoc-dev/agent-skills --skill superdoc-core
 ```
 
 ## Usage
@@ -81,7 +85,7 @@ Each skill contains:
 - [SuperDoc Documentation](https://docs.superdoc.dev)
 - [SuperDoc GitHub](https://github.com/superdoc/docx-editor)
 - [npm: superdoc](https://www.npmjs.com/package/superdoc)
-- [npm: @superdoc-dev/react](https://www.npmjs.com/package/@superdoc-dev/react)
+- [npm: @superdoc/react](https://www.npmjs.com/package/@superdoc/react)
 
 ## License
 
